@@ -1,0 +1,20 @@
+ADDING QUESTIONS (no app changes needed)
+
+1. Edit questions.json (or ask Claude for a new one and replace the file).
+2. Upload the folder again to Netlify Drop (or push to GitHub Pages).
+3. Students get the new questions the next time they open the app online.
+
+FORMAT
+Add a question inside a subject's "questions" list:
+  { "q": "Question text?",
+    "options": ["A text", "B text", "C text", "D text"],
+    "correct": 1,
+    "explain": "Why the answer is right." }
+
+- Exactly 4 options. "correct" is the position of the right option, starting at 0 (0=A, 1=B, 2=C, 3=D).
+- Add a new subject by adding { "id": "short-id", "name": "Subject Name", "questions": [ ... ] }.
+  Use a new unique id. Never rename an existing id, or students' saved mastery for it resets.
+- Invalid questions are skipped automatically and never break the app.
+- Check your JSON at jsonlint.com before uploading (a missing comma is the usual mistake).
+
+TIP: to have Claude add more, upload your current questions.json in chat and say what to add.

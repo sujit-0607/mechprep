@@ -1,0 +1,1230 @@
+[
+ {
+  "id": "som",
+  "name": "Strength of Materials",
+  "questions": [
+   {
+    "q": "For a simply supported beam carrying a single central point load, the maximum bending moment occurs at:",
+    "options": [
+     "The supports",
+     "Mid-span",
+     "Quarter span",
+     "It is uniform throughout"
+    ],
+    "correct": 1,
+    "explain": "For a central point load W on a simply supported beam of span L, the bending moment diagram is triangular, peaking at mid-span with a value of WL/4."
+   },
+   {
+    "q": "The ratio of lateral strain to longitudinal strain, within the elastic limit, is called:",
+    "options": [
+     "Modulus of rigidity",
+     "Poisson's ratio",
+     "Bulk modulus",
+     "Young's modulus"
+    ],
+    "correct": 1,
+    "explain": "Poisson's ratio (ν) quantifies how much a material contracts laterally when stretched longitudinally, within the elastic range."
+   },
+   {
+    "q": "Which failure theory is classically used for predicting yielding in ductile materials under combined stress?",
+    "options": [
+     "Maximum principal stress theory",
+     "Maximum shear stress theory (Tresca)",
+     "Maximum principal strain theory",
+     "No theory is needed"
+    ],
+    "correct": 1,
+    "explain": "Tresca's maximum shear stress theory (and the closely related von Mises criterion) are standard for ductile materials, since yielding in ductile metals is driven by shear."
+   },
+   {
+    "q": "A point of contraflexure in a beam is a location where:",
+    "options": [
+     "Shear force is zero",
+     "Bending moment changes sign",
+     "Deflection is at its maximum",
+     "Slope of the beam is zero"
+    ],
+    "correct": 1,
+    "explain": "At a point of contraflexure, the beam curvature reverses: the bending moment passes through zero and changes from sagging to hogging or vice versa."
+   },
+   {
+    "q": "The slenderness ratio of a column is defined as:",
+    "options": [
+     "Effective length ÷ radius of gyration",
+     "Cross-section area ÷ length",
+     "Load ÷ area",
+     "Length ÷ diameter"
+    ],
+    "correct": 0,
+    "explain": "Slenderness ratio = Le / k, where k is the radius of gyration. It governs whether a column fails by crushing (short) or buckling (long, per Euler's formula)."
+   },
+   {
+    "q": "The strain energy stored in a body due to a gradually applied load is given by:",
+    "options": [
+     "Load × deflection",
+     "½ × Load × deflection",
+     "Load² ÷ (2AE)",
+     "Load ÷ (AE)"
+    ],
+    "correct": 1,
+    "explain": "For a gradually applied load, the load-deflection graph is a straight line through the origin, so the work done, and hence strain energy stored, is the area of that triangle: ½Pδ."
+   },
+   {
+    "q": "In a thin cylindrical pressure vessel under internal pressure, the hoop stress compared to the longitudinal stress is:",
+    "options": [
+     "Equal to it",
+     "Half of it",
+     "Twice it",
+     "Four times it"
+    ],
+    "correct": 2,
+    "explain": "For a thin cylinder, hoop stress = pd/2t while longitudinal stress = pd/4t, so the hoop stress is exactly double the longitudinal stress."
+   },
+   {
+    "q": "Fatigue cracks in machine components most commonly initiate at:",
+    "options": [
+     "The centroid of the cross-section",
+     "Points of stress concentration such as notches and fillets",
+     "The neutral axis",
+     "Uniformly across the whole section"
+    ],
+    "correct": 1,
+    "explain": "Stress concentrations at geometric discontinuities (fillets, keyways, holes) locally raise stress well above the nominal value, making them the classic origin of fatigue cracks."
+   }
+  ]
+ },
+ {
+  "id": "thermo",
+  "name": "Thermodynamics",
+  "questions": [
+   {
+    "q": "The First Law of Thermodynamics is fundamentally a statement of:",
+    "options": [
+     "Conservation of mass",
+     "Conservation of energy",
+     "Conservation of momentum",
+     "Increase of entropy"
+    ],
+    "correct": 1,
+    "explain": "The First Law states that energy can neither be created nor destroyed, only converted from one form to another. It is the energy-balance law."
+   },
+   {
+    "q": "During an irreversible process in an isolated system, the entropy of the system:",
+    "options": [
+     "Decreases",
+     "Remains constant",
+     "Increases",
+     "Becomes exactly zero"
+    ],
+    "correct": 2,
+    "explain": "The Second Law states entropy of an isolated system can never decrease; for any real (irreversible) process it strictly increases."
+   },
+   {
+    "q": "The thermal efficiency of a Carnot engine depends only on:",
+    "options": [
+     "The working substance used",
+     "The absolute temperatures of the source and sink",
+     "The pressure ratio",
+     "The volume ratio"
+    ],
+    "correct": 1,
+    "explain": "Carnot efficiency = 1 − (T_sink/T_source), using absolute temperatures. It is independent of the working substance, a key result of the Second Law."
+   },
+   {
+    "q": "For an ideal gas, internal energy is a function of:",
+    "options": [
+     "Pressure alone",
+     "Volume alone",
+     "Temperature alone",
+     "Both pressure and volume"
+    ],
+    "correct": 2,
+    "explain": "Joule's law for ideal gases states internal energy depends only on temperature, since there are no intermolecular forces to store energy via volume or pressure changes."
+   },
+   {
+    "q": "In a Rankine cycle, heat rejection to the surroundings takes place in the:",
+    "options": [
+     "Boiler",
+     "Turbine",
+     "Condenser",
+     "Feed pump"
+    ],
+    "correct": 2,
+    "explain": "Steam leaving the turbine is condensed back to saturated liquid in the condenser, rejecting latent heat to the cooling medium."
+   },
+   {
+    "q": "The Coefficient of Performance (COP) of a refrigerator is defined as:",
+    "options": [
+     "Work input ÷ heat extracted",
+     "Heat extracted ÷ work input",
+     "Heat rejected ÷ work input",
+     "Work input ÷ heat rejected"
+    ],
+    "correct": 1,
+    "explain": "COP (refrigeration) = desired effect (heat extracted from the cold space) ÷ work input. A higher COP means more cooling per unit of work."
+   },
+   {
+    "q": "An isentropic process is one that occurs at constant:",
+    "options": [
+     "Temperature",
+     "Pressure",
+     "Volume",
+     "Entropy"
+    ],
+    "correct": 3,
+    "explain": "Isentropic means constant entropy. It describes a reversible, adiabatic process (no heat transfer, no internal irreversibility)."
+   },
+   {
+    "q": "For an ideal gas, Cp (specific heat at constant pressure) compared to Cv (at constant volume) is:",
+    "options": [
+     "Less than Cv",
+     "Greater than Cv",
+     "Equal to Cv",
+     "Unrelated to Cv"
+    ],
+    "correct": 1,
+    "explain": "Cp is always greater than Cv because at constant pressure, some heat input also does boundary work in addition to raising internal energy: Cp − Cv = R."
+   }
+  ]
+ },
+ {
+  "id": "fluid",
+  "name": "Fluid Mechanics",
+  "questions": [
+   {
+    "q": "Bernoulli's equation for fluid flow is derived from the principle of conservation of:",
+    "options": [
+     "Mass",
+     "Momentum",
+     "Energy",
+     "Angular momentum"
+    ],
+    "correct": 2,
+    "explain": "Bernoulli's equation is essentially the mechanical energy balance along a streamline for an ideal, incompressible, steady flow."
+   },
+   {
+    "q": "A fluid whose viscosity remains constant regardless of the rate of shear is called:",
+    "options": [
+     "A Newtonian fluid",
+     "A non-Newtonian fluid",
+     "An ideal fluid",
+     "A compressible fluid"
+    ],
+    "correct": 0,
+    "explain": "Newtonian fluids (like water and air) show a linear relationship between shear stress and shear rate, with viscosity as the constant of proportionality."
+   },
+   {
+    "q": "The Reynolds number represents the ratio of:",
+    "options": [
+     "Viscous force to inertia force",
+     "Inertia force to viscous force",
+     "Gravity force to viscous force",
+     "Pressure force to inertia force"
+    ],
+    "correct": 1,
+    "explain": "Re = inertia force ÷ viscous force = ρVD/μ. It determines whether flow is laminar (viscous forces dominate) or turbulent (inertia dominates)."
+   },
+   {
+    "q": "Flow in a pipe is generally considered fully turbulent when the Reynolds number exceeds about:",
+    "options": [
+     "2000",
+     "2000–4000 (transition only)",
+     "4000",
+     "It is always laminar in pipes"
+    ],
+    "correct": 2,
+    "explain": "Re < 2000 is laminar, 2000–4000 is the transition zone, and Re > 4000 is considered turbulent flow in pipes."
+   },
+   {
+    "q": "The centre of pressure on a plane surface immersed in a liquid is always located:",
+    "options": [
+     "Above the centroid",
+     "Below the centroid",
+     "Exactly at the centroid",
+     "Outside the surface"
+    ],
+    "correct": 1,
+    "explain": "Because pressure increases with depth, the resultant hydrostatic force acts below the centroid of the immersed area."
+   },
+   {
+    "q": "Cavitation in pumps is caused by:",
+    "options": [
+     "Excessively high suction pressure",
+     "Local pressure dropping below vapour pressure, forming vapour bubbles",
+     "Excessively high discharge pressure",
+     "High fluid density"
+    ],
+    "correct": 1,
+    "explain": "When local pressure (typically at the impeller eye) falls below the liquid's vapour pressure, vapour bubbles form and later collapse violently downstream, causing damage."
+   },
+   {
+    "q": "The continuity equation in fluid mechanics is a statement of conservation of:",
+    "options": [
+     "Energy",
+     "Mass",
+     "Momentum",
+     "Force"
+    ],
+    "correct": 1,
+    "explain": "Continuity (ρAV = constant for steady incompressible flow) expresses that mass flow rate is conserved along a streamtube."
+   },
+   {
+    "q": "In a venturimeter, fluid pressure is at its minimum at the:",
+    "options": [
+     "Inlet section",
+     "Throat",
+     "Outlet section",
+     "Diverging cone"
+    ],
+    "correct": 1,
+    "explain": "As area decreases toward the throat, velocity increases (continuity), and by Bernoulli's principle pressure drops to its minimum there. This pressure difference is used to measure flow rate."
+   }
+  ]
+ },
+ {
+  "id": "mfg",
+  "name": "Manufacturing Processes",
+  "questions": [
+   {
+    "q": "Which casting process uses a wax pattern that is melted away before pouring metal?",
+    "options": [
+     "Sand casting",
+     "Investment (lost-wax) casting",
+     "Die casting",
+     "Centrifugal casting"
+    ],
+    "correct": 1,
+    "explain": "In investment casting, a wax pattern is coated in ceramic slurry, then melted out, leaving a cavity for molten metal. It suits intricate, high-precision parts."
+   },
+   {
+    "q": "In orthogonal cutting, the cutting edge of the tool is oriented:",
+    "options": [
+     "Inclined to the direction of tool travel",
+     "Perpendicular to the direction of tool travel",
+     "Parallel to the work axis",
+     "At 45° to the feed direction"
+    ],
+    "correct": 1,
+    "explain": "Orthogonal (2D) cutting has the cutting edge perpendicular to the relative velocity between tool and work, simplifying the mechanics to a single shear plane."
+   },
+   {
+    "q": "Which welding process uses a non-consumable tungsten electrode?",
+    "options": [
+     "MIG (GMAW)",
+     "TIG (GTAW)",
+     "Shielded Metal Arc Welding (SMAW)",
+     "Submerged Arc Welding"
+    ],
+    "correct": 1,
+    "explain": "TIG welding uses a non-consumable tungsten electrode with a separate filler rod, shielded by inert gas. It gives high-quality, precise welds."
+   },
+   {
+    "q": "Honing is best described as a finishing process that:",
+    "options": [
+     "Improves surface finish and geometric accuracy of holes using abrasive stones",
+     "Cuts external gear teeth",
+     "Pulls a wire through a reducing die",
+     "Forces molten plastic into a mould"
+    ],
+    "correct": 0,
+    "explain": "Honing uses rotating and reciprocating abrasive stones inside a bore (like an engine cylinder) to improve both surface finish and roundness/straightness."
+   },
+   {
+    "q": "Reducing the cross-section of a wire by pulling it through a die is called:",
+    "options": [
+     "Extrusion",
+     "Wire drawing",
+     "Rolling",
+     "Forging"
+    ],
+    "correct": 1,
+    "explain": "In drawing, the material is pulled (in tension) through a die that reduces its diameter, as opposed to extrusion, where material is pushed through the die."
+   },
+   {
+    "q": "Which of these is a non-traditional (unconventional) machining process?",
+    "options": [
+     "Turning",
+     "Milling",
+     "Electrical Discharge Machining (EDM)",
+     "Drilling"
+    ],
+    "correct": 2,
+    "explain": "EDM removes material through repeated electrical spark erosion rather than mechanical chip formation. It suits hard, conductive materials and complex shapes."
+   },
+   {
+    "q": "According to Taylor's tool life equation, tool life is most sensitive to changes in:",
+    "options": [
+     "Cutting speed",
+     "Depth of cut",
+     "Feed rate",
+     "Coolant type"
+    ],
+    "correct": 0,
+    "explain": "Taylor's equation VTⁿ = C shows tool life T is strongly dependent on cutting speed V, making speed the dominant factor in tool wear."
+   },
+   {
+    "q": "Injection molding is a manufacturing process primarily used for:",
+    "options": [
+     "Structural metals",
+     "Thermoplastics",
+     "Technical ceramics",
+     "Fibre composites only"
+    ],
+    "correct": 1,
+    "explain": "Injection molding melts thermoplastic pellets and forces them into a mould cavity under pressure, ideal for mass-producing plastic components."
+   }
+  ]
+ },
+ {
+  "id": "design",
+  "name": "Machine Design",
+  "questions": [
+   {
+    "q": "Factor of safety in design is generally defined as the ratio of:",
+    "options": [
+     "Working stress to ultimate stress",
+     "Ultimate (or yield) stress to allowable/working stress",
+     "Yield stress to ultimate stress",
+     "Working stress to yield stress"
+    ],
+    "correct": 1,
+    "explain": "FoS = ultimate (or yield) stress ÷ design (allowable) stress. It provides a margin against uncertainties in loading, material, and manufacturing."
+   },
+   {
+    "q": "Preferred numbers are used in engineering design to:",
+    "options": [
+     "Randomize component sizes",
+     "Standardize a rational series of dimensions/capacities",
+     "Increase manufacturing cost",
+     "Eliminate the need for tolerances"
+    ],
+    "correct": 1,
+    "explain": "Preferred number series (like the Renard R5, R10 series) let designers pick sizes from a standard geometric progression, reducing the variety of tools, gauges, and stock needed."
+   },
+   {
+    "q": "A sunk key with an extended head, provided for easy removal, is called a:",
+    "options": [
+     "Feather key",
+     "Gib head key",
+     "Woodruff key",
+     "Saddle key"
+    ],
+    "correct": 1,
+    "explain": "A gib head key is a tapered sunk key with a head projecting out, allowing it to be driven out easily where the key end isn't otherwise accessible."
+   },
+   {
+    "q": "The endurance limit of a material is the stress level below which it can withstand:",
+    "options": [
+     "A finite, specified number of cycles",
+     "An infinite number of stress reversals without fatigue failure",
+     "Exactly one load cycle",
+     "Static load applied indefinitely"
+    ],
+    "correct": 1,
+    "explain": "The endurance (fatigue) limit, seen clearly in ferrous S-N curves, is the stress amplitude below which the material can theoretically endure infinite cycles without fatigue failure."
+   },
+   {
+    "q": "In a bolted joint under eccentric loading, which bolt experiences the maximum stress?",
+    "options": [
+     "The bolt closest to the load line",
+     "The bolt farthest from the centroid of the bolt group",
+     "All bolts equally",
+     "The centrally located bolt"
+    ],
+    "correct": 1,
+    "explain": "Eccentric loading creates a moment about the bolt group's centroid; the resulting shear in each bolt is proportional to its distance from the centroid, so the farthest bolt sees the highest stress."
+   },
+   {
+    "q": "A flywheel is primarily used in machinery to:",
+    "options": [
+     "Increase speed fluctuation for better control",
+     "Reduce speed fluctuation by storing and releasing kinetic energy",
+     "Convert rotary motion into linear motion",
+     "Balance rotating masses"
+    ],
+    "correct": 1,
+    "explain": "A flywheel smooths cyclic variations in torque (e.g., in an IC engine) by absorbing excess kinetic energy in high-torque phases and releasing it in low-torque phases."
+   },
+   {
+    "q": "Which gear type is used to connect two non-intersecting, non-parallel (skew) shafts?",
+    "options": [
+     "Spur gear",
+     "Bevel gear",
+     "Worm gear",
+     "Helical gear (parallel shafts)"
+    ],
+    "correct": 2,
+    "explain": "Worm gearing connects perpendicular, non-intersecting shafts and also provides a high reduction ratio in a compact package."
+   },
+   {
+    "q": "A screw thread is self-locking when:",
+    "options": [
+     "The helix angle is greater than the friction angle",
+     "The friction angle is greater than or equal to the helix angle",
+     "The pitch is smaller than the core diameter",
+     "The number of starts is more than one"
+    ],
+    "correct": 1,
+    "explain": "Self-locking occurs when the friction angle is greater than or equal to the helix angle, so friction alone prevents the thread from unwinding under axial load."
+   }
+  ]
+ },
+ {
+  "id": "tom",
+  "name": "Theory of Machines",
+  "questions": [
+   {
+    "q": "The number of degrees of freedom of a planar mechanism is calculated using:",
+    "options": [
+     "Bernoulli's equation",
+     "Grubler's (Kutzbach) criterion",
+     "Euler's equation",
+     "Newton's second law"
+    ],
+    "correct": 1,
+    "explain": "Kutzbach's criterion, DOF = 3(n−1) − 2j₁ − j₂, relates the number of links and joints to the mobility of a planar mechanism."
+   },
+   {
+    "q": "By Grashof's law, if the shortest link of a four-bar mechanism is fixed, the mechanism becomes a:",
+    "options": [
+     "Double-crank mechanism",
+     "Crank-rocker mechanism",
+     "Double-rocker mechanism",
+     "Locked structure"
+    ],
+    "correct": 0,
+    "explain": "When the Grashof condition is satisfied, fixing the shortest link lets both adjacent links rotate fully, giving a double-crank (drag-link) mechanism."
+   },
+   {
+    "q": "The Coriolis component of acceleration arises for a point that is:",
+    "options": [
+     "Moving in a straight line at constant velocity",
+     "Sliding along a link that is itself rotating",
+     "In pure rotation about a fixed centre",
+     "Completely at rest"
+    ],
+    "correct": 1,
+    "explain": "Coriolis acceleration appears whenever a point slides along a rotating link, as in quick-return and slotted-lever mechanisms."
+   },
+   {
+    "q": "In cam-follower design, the pressure angle should generally be kept:",
+    "options": [
+     "As large as possible",
+     "As small as possible",
+     "Exactly 90°",
+     "It has no effect on performance"
+    ],
+    "correct": 1,
+    "explain": "A smaller pressure angle reduces side thrust on the follower guide, lowering friction and wear. Very large pressure angles can cause the follower to jam."
+   },
+   {
+    "q": "Balancing of rotating masses in machinery is done mainly to eliminate:",
+    "options": [
+     "Torque variation",
+     "Centrifugal forces that cause vibration",
+     "Friction losses",
+     "Material wear alone"
+    ],
+    "correct": 1,
+    "explain": "Unbalanced rotating masses generate centrifugal forces that change direction as the shaft turns, producing vibration, noise, and bearing wear. Balancing cancels them."
+   },
+   {
+    "q": "A gyroscopic couple acts significantly on a ship during:",
+    "options": [
+     "Steady straight-line cruising",
+     "Pitching, rolling, or steering manoeuvres",
+     "While anchored",
+     "While loading cargo at port"
+    ],
+    "correct": 1,
+    "explain": "Any change in the plane of rotation of the ship's rotating machinery (engine, turbine), caused by pitching, rolling, or turning, induces a gyroscopic reaction couple on the hull."
+   },
+   {
+    "q": "For the same pair of surfaces, static friction compared to kinetic (dynamic) friction is:",
+    "options": [
+     "Always less than kinetic friction",
+     "Generally greater than or equal to kinetic friction",
+     "Always exactly equal to it",
+     "Completely unrelated"
+    ],
+    "correct": 1,
+    "explain": "Static friction must be overcome to start motion and is generally equal to or slightly greater than kinetic friction, which acts once sliding has begun."
+   },
+   {
+    "q": "In a slider-crank mechanism, the slider's velocity is maximum when the crank angle is:",
+    "options": [
+     "Exactly 0°",
+     "Exactly 90°",
+     "Somewhat less than 90° (depends on the connecting rod ratio)",
+     "Exactly 180°"
+    ],
+    "correct": 2,
+    "explain": "Because of the connecting rod's obliquity, maximum slider velocity occurs slightly before the crank reaches 90°, except in the limiting case of an infinitely long rod."
+   }
+  ]
+ },
+ {
+  "id": "met",
+  "name": "Metrology & Quality Control",
+  "questions": [
+   {
+    "q": "A vernier caliper has 10 vernier divisions equal to 9 main-scale divisions, and 1 MSD = 1 mm. Its least count is:",
+    "options": [
+     "0.01 mm",
+     "0.1 mm",
+     "0.5 mm",
+     "1 mm"
+    ],
+    "correct": 1,
+    "explain": "LC = 1 MSD − 1 VSD = 1 − 0.9 = 0.1 mm."
+   },
+   {
+    "q": "Slip gauges are mainly used as:",
+    "options": [
+     "Cutting tools",
+     "Length standards for calibration and precision setting",
+     "Surface roughness testers",
+     "Angle protractors"
+    ],
+    "correct": 1,
+    "explain": "Slip (gauge) blocks wring together to build precise lengths and calibrate other instruments."
+   },
+   {
+    "q": "Precision of a measuring process refers to:",
+    "options": [
+     "Closeness of repeated readings to each other",
+     "Closeness of the reading to the true value",
+     "Smallest readable division",
+     "Range of the instrument"
+    ],
+    "correct": 0,
+    "explain": "Precision is repeatability; accuracy is closeness to the true value."
+   },
+   {
+    "q": "The 'Go' end of a plug gauge for a hole checks the:",
+    "options": [
+     "Maximum material limit (lower size limit)",
+     "Minimum material limit",
+     "Mean size",
+     "Surface finish"
+    ],
+    "correct": 0,
+    "explain": "Go gauges check the maximum-material condition, so the hole must be at least the lower limit size."
+   },
+   {
+    "q": "Ra is a parameter used to express:",
+    "options": [
+     "Hardness",
+     "Surface roughness",
+     "Tolerance grade",
+     "Thread pitch"
+    ],
+    "correct": 1,
+    "explain": "Ra is the arithmetic mean deviation of the surface profile from its mean line."
+   },
+   {
+    "q": "Interchangeability of parts is achieved mainly through:",
+    "options": [
+     "Limits, fits and tolerances",
+     "Higher hardness",
+     "Larger sizes",
+     "Surface coatings"
+    ],
+    "correct": 0,
+    "explain": "Standard limits and fits let separately made parts assemble without selection."
+   },
+   {
+    "q": "In a clearance fit, the largest shaft is always ___ the smallest hole.",
+    "options": [
+     "Larger than",
+     "Smaller than",
+     "Equal to",
+     "Unrelated to"
+    ],
+    "correct": 1,
+    "explain": "Clearance means the shaft is smaller than the hole, so assembly is free."
+   }
+  ]
+ },
+ {
+  "id": "ic",
+  "name": "IC Engines & Automobile",
+  "questions": [
+   {
+    "q": "In a four-stroke engine, one power stroke occurs every:",
+    "options": [
+     "1 crankshaft revolution",
+     "2 crankshaft revolutions",
+     "4 crankshaft revolutions",
+     "Half a revolution"
+    ],
+    "correct": 1,
+    "explain": "Four strokes take 720°, i.e. two crank revolutions, per cycle."
+   },
+   {
+    "q": "Which engine typically has the higher compression ratio?",
+    "options": [
+     "Petrol (SI)",
+     "Diesel (CI)",
+     "Both equal",
+     "Depends on tank size"
+    ],
+    "correct": 1,
+    "explain": "CI engines compress only air (about 14–22:1); SI engines are limited by knock (about 8–11:1)."
+   },
+   {
+    "q": "Octane number measures a petrol's:",
+    "options": [
+     "Resistance to knocking",
+     "Ignition delay",
+     "Calorific value",
+     "Viscosity"
+    ],
+    "correct": 0,
+    "explain": "Higher octane means better anti-knock quality."
+   },
+   {
+    "q": "Knocking in an SI engine is caused by:",
+    "options": [
+     "Late spark timing",
+     "Auto-ignition of the end gas before the flame front arrives",
+     "Excess lubricating oil",
+     "Low compression ratio"
+    ],
+    "correct": 1,
+    "explain": "The unburnt end gas ignites spontaneously, causing a sharp pressure spike."
+   },
+   {
+    "q": "The ideal cycle for a petrol engine is the:",
+    "options": [
+     "Otto cycle",
+     "Diesel cycle",
+     "Brayton cycle",
+     "Rankine cycle"
+    ],
+    "correct": 0,
+    "explain": "Otto: constant-volume heat addition. Diesel: constant-pressure heat addition."
+   },
+   {
+    "q": "The stoichiometric air-fuel ratio for petrol is about:",
+    "options": [
+     "5:1",
+     "15:1",
+     "30:1",
+     "50:1"
+    ],
+    "correct": 1,
+    "explain": "Roughly 14.7:1 by mass for complete combustion."
+   },
+   {
+    "q": "A carburettor's function is to:",
+    "options": [
+     "Cool the engine",
+     "Mix air and fuel in the correct proportion",
+     "Filter the oil",
+     "Ignite the charge"
+    ],
+    "correct": 1,
+    "explain": "It atomises fuel into the intake air. Modern engines use fuel injection instead."
+   }
+  ]
+ },
+ {
+  "id": "cam",
+  "name": "CAD/CAM & CNC",
+  "questions": [
+   {
+    "q": "In CNC part programming, G01 commands:",
+    "options": [
+     "Rapid positioning",
+     "Linear interpolation at a set feed rate",
+     "Clockwise circular interpolation",
+     "Dwell"
+    ],
+    "correct": 1,
+    "explain": "G00 is rapid, G01 linear feed, G02/G03 circular arcs, G04 dwell."
+   },
+   {
+    "q": "The M03 code turns the spindle:",
+    "options": [
+     "Off",
+     "On clockwise",
+     "On counter-clockwise",
+     "To tool change"
+    ],
+    "correct": 1,
+    "explain": "M03 spindle CW, M04 CCW, M05 stop, M06 tool change."
+   },
+   {
+    "q": "An open-loop CNC system lacks:",
+    "options": [
+     "A control unit",
+     "A feedback device",
+     "A drive motor",
+     "A program"
+    ],
+    "correct": 1,
+    "explain": "Open-loop systems (often with steppers) send commands without measuring actual position."
+   },
+   {
+    "q": "Constructive Solid Geometry (CSG) builds a solid model using:",
+    "options": [
+     "Boolean operations on primitives",
+     "Only wireframe edges",
+     "Only surface patches",
+     "G-codes"
+    ],
+    "correct": 0,
+    "explain": "CSG combines primitives (box, cylinder, sphere) via union, difference and intersection."
+   },
+   {
+    "q": "G90 in a CNC program selects:",
+    "options": [
+     "Incremental programming",
+     "Absolute programming",
+     "Inch units",
+     "Metric units"
+    ],
+    "correct": 1,
+    "explain": "G90 absolute coordinates, G91 incremental."
+   },
+   {
+    "q": "The canned cycle G81 in CNC is used for:",
+    "options": [
+     "Simple drilling",
+     "Facing",
+     "Tool change",
+     "Coolant control"
+    ],
+    "correct": 0,
+    "explain": "G81 rapids in, feeds to depth, then rapids out."
+   },
+   {
+    "q": "CAM software mainly generates:",
+    "options": [
+     "Tool paths and G-code",
+     "Stress contours",
+     "Bills of material",
+     "Photorealistic renders"
+    ],
+    "correct": 0,
+    "explain": "CAM turns the CAD model into machine instructions."
+   }
+  ]
+ },
+ {
+  "id": "ie",
+  "name": "Industrial Engineering",
+  "questions": [
+   {
+    "q": "Kanban is a tool of:",
+    "options": [
+     "Just-in-time pull production",
+     "Quality inspection",
+     "Machine design",
+     "Casting defects"
+    ],
+    "correct": 0,
+    "explain": "Kanban cards signal that downstream stations need more material, limiting work-in-process."
+   },
+   {
+    "q": "DMAIC in Six Sigma stands for:",
+    "options": [
+     "Define, Measure, Analyze, Improve, Control",
+     "Design, Make, Assemble, Inspect, Calibrate",
+     "Decide, Manage, Act, Inspect, Check",
+     "Draw, Model, Analyze, Install, Certify"
+    ],
+    "correct": 0,
+    "explain": "DMAIC is the structured improvement cycle for existing processes."
+   },
+   {
+    "q": "Work study consists of:",
+    "options": [
+     "Method study and work measurement",
+     "Inventory and purchasing",
+     "Casting and welding",
+     "Design and drafting"
+    ],
+    "correct": 0,
+    "explain": "Method study finds a better way; work measurement sets the standard time."
+   },
+   {
+    "q": "The EOQ model minimises the sum of:",
+    "options": [
+     "Ordering cost and holding cost",
+     "Labour and material cost",
+     "Tooling and setup time",
+     "Sales and profit"
+    ],
+    "correct": 0,
+    "explain": "EOQ = √(2DS/H) where ordering and carrying costs balance."
+   },
+   {
+    "q": "The critical path in a project network is the:",
+    "options": [
+     "Shortest path",
+     "Longest-duration path, with zero float",
+     "Path with most activities",
+     "Cheapest path"
+    ],
+    "correct": 1,
+    "explain": "Delay on any critical activity delays the whole project."
+   },
+   {
+    "q": "Time study sets a standard time using:",
+    "options": [
+     "A stopwatch with performance rating and allowances",
+     "A vernier caliper",
+     "A strain gauge",
+     "A pitot tube"
+    ],
+    "correct": 0,
+    "explain": "Standard time = observed time × rating + allowances."
+   },
+   {
+    "q": "Pareto analysis (80/20) suggests that:",
+    "options": [
+     "A few causes produce most defects",
+     "Defects are evenly spread",
+     "20% of defects need no action",
+     "Causes are random"
+    ],
+    "correct": 0,
+    "explain": "Fixing the vital few causes removes most of the problem."
+   }
+  ]
+ },
+ {
+  "id": "hp",
+  "name": "Hydraulics & Pneumatics",
+  "questions": [
+   {
+    "q": "Pascal's law states that pressure applied to an enclosed fluid is:",
+    "options": [
+     "Lost to friction",
+     "Transmitted equally in all directions",
+     "Transmitted only downward",
+     "Doubled at the walls"
+    ],
+    "correct": 1,
+    "explain": "This is the basis of hydraulic jacks and presses."
+   },
+   {
+    "q": "A valve used to limit the maximum pressure in a hydraulic circuit is a:",
+    "options": [
+     "Check valve",
+     "Relief valve",
+     "Flow control valve",
+     "Shuttle valve"
+    ],
+    "correct": 1,
+    "explain": "The relief valve opens at a set pressure and returns excess flow to the tank."
+   },
+   {
+    "q": "Hydraulics is preferred over pneumatics for heavy loads mainly because oil is:",
+    "options": [
+     "Cheaper than air",
+     "Nearly incompressible, allowing high pressure and stiff control",
+     "Lighter than air",
+     "Always cleaner"
+    ],
+    "correct": 1,
+    "explain": "Incompressibility gives high force density and precise positioning."
+   },
+   {
+    "q": "FRL in a pneumatic system stands for:",
+    "options": [
+     "Filter, Regulator, Lubricator",
+     "Flow, Release, Load",
+     "Fan, Relay, Limit",
+     "Fluid, Return, Line"
+    ],
+    "correct": 0,
+    "explain": "The FRL unit conditions compressed air before it reaches actuators."
+   },
+   {
+    "q": "A double-acting cylinder is powered by fluid pressure:",
+    "options": [
+     "In the extend stroke only",
+     "In both extend and retract strokes",
+     "By a spring on return",
+     "Only by gravity"
+    ],
+    "correct": 1,
+    "explain": "Single-acting cylinders use a spring or load for the return."
+   },
+   {
+    "q": "The pump type most used in high-pressure hydraulics is:",
+    "options": [
+     "Positive displacement",
+     "Centrifugal",
+     "Jet",
+     "Airlift"
+    ],
+    "correct": 0,
+    "explain": "Gear, vane and piston pumps deliver a fixed volume per revolution."
+   },
+   {
+    "q": "An accumulator in a hydraulic circuit:",
+    "options": [
+     "Stores pressurised fluid energy",
+     "Heats the oil",
+     "Filters dirt",
+     "Measures flow"
+    ],
+    "correct": 0,
+    "explain": "It stores energy and absorbs pressure shocks."
+   }
+  ]
+ },
+ {
+  "id": "hvac",
+  "name": "HVAC & Refrigeration",
+  "questions": [
+   {
+    "q": "One ton of refrigeration is approximately:",
+    "options": [
+     "1 kW",
+     "3.517 kW",
+     "5 kW",
+     "10 kW"
+    ],
+    "correct": 1,
+    "explain": "1 TR = 12,000 BTU/h ≈ 3.517 kW, the heat to melt a ton of ice in 24 h."
+   },
+   {
+    "q": "In a vapour compression cycle, the refrigerant is throttled in the:",
+    "options": [
+     "Compressor",
+     "Condenser",
+     "Expansion device",
+     "Evaporator"
+    ],
+    "correct": 2,
+    "explain": "The expansion valve drops pressure and temperature before the evaporator."
+   },
+   {
+    "q": "Relative humidity is the ratio of:",
+    "options": [
+     "Mass of vapour to mass of dry air",
+     "Actual vapour pressure to saturation pressure at the same temperature",
+     "Dry-bulb to wet-bulb temperature",
+     "Vapour mass to total mass"
+    ],
+    "correct": 1,
+    "explain": "That ratio, expressed as a percentage, is relative humidity."
+   },
+   {
+    "q": "Dew point temperature is the temperature at which moist air:",
+    "options": [
+     "Boils",
+     "Becomes saturated when cooled at constant pressure and moisture content",
+     "Freezes",
+     "Reaches maximum density"
+    ],
+    "correct": 1,
+    "explain": "Cooling below it causes condensation."
+   },
+   {
+    "q": "Compared with R-12, refrigerant R-134a has:",
+    "options": [
+     "Higher ozone depletion potential",
+     "Zero ozone depletion potential",
+     "More chlorine",
+     "Lower safety"
+    ],
+    "correct": 1,
+    "explain": "R-134a contains no chlorine, so ODP is zero, though it still has global warming potential."
+   },
+   {
+    "q": "For unsaturated air, wet-bulb temperature is ___ dry-bulb temperature.",
+    "options": [
+     "Greater than",
+     "Less than",
+     "Equal to",
+     "Double"
+    ],
+    "correct": 1,
+    "explain": "Evaporation cools the wet bulb. They are equal only at 100% RH."
+   },
+   {
+    "q": "The part of a refrigeration system that absorbs heat from the cooled space is the:",
+    "options": [
+     "Condenser",
+     "Evaporator",
+     "Compressor",
+     "Expansion valve"
+    ],
+    "correct": 1,
+    "explain": "Liquid refrigerant boils in the evaporator, absorbing latent heat."
+   }
+  ]
+ },
+ {
+  "id": "mecha",
+  "name": "Mechatronics & Robotics",
+  "questions": [
+   {
+    "q": "The minimum DOF needed to place an object at any position and orientation in 3D space is:",
+    "options": [
+     "3",
+     "4",
+     "6",
+     "9"
+    ],
+    "correct": 2,
+    "explain": "Three translations plus three rotations make 6."
+   },
+   {
+    "q": "An optical encoder is used to measure:",
+    "options": [
+     "Temperature",
+     "Shaft position and speed",
+     "Pressure",
+     "Strain"
+    ],
+    "correct": 1,
+    "explain": "Incremental or absolute encoders give angular position feedback."
+   },
+   {
+    "q": "A stepper motor rotates:",
+    "options": [
+     "Continuously at constant speed only",
+     "By a fixed angle for each input pulse",
+     "Only in one direction",
+     "Without any driver"
+    ],
+    "correct": 1,
+    "explain": "Pulse count sets the angle and pulse rate sets the speed."
+   },
+   {
+    "q": "A very common PLC programming language is:",
+    "options": [
+     "Ladder logic",
+     "Fortran",
+     "COBOL",
+     "HTML"
+    ],
+    "correct": 0,
+    "explain": "Ladder logic mimics relay circuits and is standard in industry (IEC 61131-3)."
+   },
+   {
+    "q": "In a PID controller, the integral term mainly:",
+    "options": [
+     "Eliminates steady-state error",
+     "Predicts future error",
+     "Increases noise only",
+     "Sets the sampling rate"
+    ],
+    "correct": 0,
+    "explain": "Integral action accumulates error until the output reaches the set point."
+   },
+   {
+    "q": "A strain gauge works by:",
+    "options": [
+     "Resistance changing with deformation",
+     "Emitting light",
+     "Generating heat",
+     "Measuring magnetic field"
+    ],
+    "correct": 0,
+    "explain": "Strain alters electrical resistance, usually read through a Wheatstone bridge."
+   },
+   {
+    "q": "An ADC in a mechatronic system:",
+    "options": [
+     "Converts analogue signals to digital",
+     "Amplifies torque",
+     "Cools the processor",
+     "Stores programs"
+    ],
+    "correct": 0,
+    "explain": "It lets a microcontroller read analogue sensors."
+   }
+  ]
+ },
+ {
+  "id": "apt",
+  "name": "Aptitude & Basic Mechanics",
+  "questions": [
+   {
+    "q": "The SI unit of torque is:",
+    "options": [
+     "N",
+     "N·m",
+     "Pa",
+     "W"
+    ],
+    "correct": 1,
+    "explain": "Torque is force times perpendicular distance."
+   },
+   {
+    "q": "A 10 kg block rests on a floor with μs = 0.4 (g = 10 m/s²). The force needed to start sliding is:",
+    "options": [
+     "4 N",
+     "40 N",
+     "100 N",
+     "400 N"
+    ],
+    "correct": 1,
+    "explain": "N = mg = 100 N, so F = μs·N = 0.4 × 100 = 40 N."
+   },
+   {
+    "q": "Power transmitted by a rotating shaft equals:",
+    "options": [
+     "Torque ÷ angular velocity",
+     "Torque × angular velocity",
+     "Torque + angular velocity",
+     "Torque² × angular velocity"
+    ],
+    "correct": 1,
+    "explain": "P = Tω, with ω in rad/s."
+   },
+   {
+    "q": "The moment of inertia of a solid disc about its central axis is:",
+    "options": [
+     "MR²",
+     "½MR²",
+     "⅖MR²",
+     "⅓ML²"
+    ],
+    "correct": 1,
+    "explain": "A thin ring is MR², a solid sphere is ⅖MR²."
+   },
+   {
+    "q": "A speed of 72 km/h equals:",
+    "options": [
+     "10 m/s",
+     "20 m/s",
+     "25 m/s",
+     "72 m/s"
+    ],
+    "correct": 1,
+    "explain": "Divide km/h by 3.6: 72 ÷ 3.6 = 20 m/s."
+   },
+   {
+    "q": "A car goes from rest to 20 m/s in 5 s. Its acceleration is:",
+    "options": [
+     "2 m/s²",
+     "4 m/s²",
+     "5 m/s²",
+     "100 m/s²"
+    ],
+    "correct": 1,
+    "explain": "a = (v − u)/t = 20/5 = 4 m/s²."
+   },
+   {
+    "q": "The efficiency of a machine is:",
+    "options": [
+     "Output ÷ input",
+     "Input ÷ output",
+     "Output × input",
+     "Output − input"
+    ],
+    "correct": 0,
+    "explain": "It is always below 100% for real machines because of losses."
+   }
+  ]
+ }
+]
