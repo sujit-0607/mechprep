@@ -1,6 +1,6 @@
 // Bump CACHE when you change index.html so students get the update.
 // questions.json is always fetched fresh when online, so new questions appear without touching this file.
-const CACHE = 'mechprep-v5';
+const CACHE = 'mechprep-v6';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './questions.json'];
 
 self.addEventListener('install', e => {

@@ -738,5 +738,29 @@ const b=sp.querySelector('#spgo');if(b){b.addEventListener('click',closeSplash);
 render();
 })();
 </script>
+<script>
+(function(){
+let armed=false,timer=null,justReset=false;
+const _r=render;
+render=function(){_r();addReset()};
+function addReset(){
+ if(state.screen!=='home'||!app.querySelector)return;
+ const box=app.querySelector('.modes');if(!box)return;
+ const b=document.createElement('button');
+ b.className='btn ghost';b.id='resetbtn';b.textContent='↺ Reset progress';
+ b.style.color='var(--red)';b.style.boxShadow='inset 0 0 0 1.5px var(--red)';
+ b.addEventListener('click',()=>resetProgress(b));
+ box.appendChild(b);
+ if(justReset){justReset=false;const m=document.createElement('span');m.textContent='✓ Progress cleared. Starting fresh.';m.style.cssText='font-size:.75rem;color:var(--green);align-self:center';box.appendChild(m)}
+}
+function resetProgress(b){
+ if(!armed){b.textContent='⚠ Tap again to confirm';armed=true;timer=setTimeout(()=>{armed=false;render()},4000);return}
+ clearTimeout(timer);armed=false;
+ try{localStorage.removeItem('mechprep:stats')}catch(e){}
+ justReset=true;render();
+}
+render();
+})();
+</script>
 </body>
 </html>
