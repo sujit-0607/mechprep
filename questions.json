@@ -90,6 +90,28 @@
     ],
     "correct": 1,
     "explain": "Stress concentrations at geometric discontinuities (fillets, keyways, holes) locally raise stress well above the nominal value, making them the classic origin of fatigue cracks."
+   },
+   {
+    "q": "Young's modulus is defined as the ratio of:",
+    "options": [
+     "Lateral strain to longitudinal strain",
+     "Stress to strain within the elastic limit",
+     "Shear stress to shear strain",
+     "Pressure to volumetric strain"
+    ],
+    "correct": 1,
+    "explain": "E = σ/ε in the linear elastic region. It measures a material's stiffness."
+   },
+   {
+    "q": "A cantilever of length L carries a point load W at its free end. The maximum bending moment is:",
+    "options": [
+     "WL/4",
+     "WL/2",
+     "WL",
+     "WL/8"
+    ],
+    "correct": 2,
+    "explain": "Moment grows linearly from zero at the free end to WL at the fixed support."
    }
   ]
  },
@@ -184,6 +206,28 @@
     ],
     "correct": 1,
     "explain": "Cp is always greater than Cv because at constant pressure, some heat input also does boundary work in addition to raising internal energy: Cp − Cv = R."
+   },
+   {
+    "q": "The Clausius statement of the Second Law says it is impossible for a cyclic device to:",
+    "options": [
+     "Produce work from a single reservoir",
+     "Transfer heat from a cold body to a hot body with no other effect",
+     "Convert work completely into heat",
+     "Keep entropy constant"
+    ],
+    "correct": 1,
+    "explain": "Heat will not flow from cold to hot on its own. Kelvin-Planck is the single-reservoir statement."
+   },
+   {
+    "q": "In an ideal throttling process through a valve, the enthalpy of the fluid:",
+    "options": [
+     "Increases",
+     "Decreases",
+     "Remains constant",
+     "Becomes zero"
+    ],
+    "correct": 2,
+    "explain": "Throttling is adiabatic with no work and negligible kinetic energy change, so h₁ ≈ h₂."
    }
   ]
  },
@@ -278,6 +322,28 @@
     ],
     "correct": 1,
     "explain": "As area decreases toward the throat, velocity increases (continuity), and by Bernoulli's principle pressure drops to its minimum there. This pressure difference is used to measure flow rate."
+   },
+   {
+    "q": "Frictional head loss in a pipe is given by the Darcy–Weisbach equation:",
+    "options": [
+     "hf = fLV²/(2gD)",
+     "hf = ρgh",
+     "hf = V²/2g only",
+     "hf = pQ"
+    ],
+    "correct": 0,
+    "explain": "Loss rises with pipe length and velocity squared, and falls with diameter."
+   },
+   {
+    "q": "The Mach number is the ratio of:",
+    "options": [
+     "Flow speed to the speed of sound",
+     "Inertia force to viscous force",
+     "Pressure to density",
+     "Gravity force to inertia force"
+    ],
+    "correct": 0,
+    "explain": "Mach 1 marks the sonic condition. It governs compressible flow behaviour."
    }
   ]
  },
@@ -372,6 +438,28 @@
     ],
     "correct": 1,
     "explain": "Injection molding melts thermoplastic pellets and forces them into a mould cavity under pressure, ideal for mass-producing plastic components."
+   },
+   {
+    "q": "Which sheet-metal process draws a flat blank into a hollow cup shape using a punch and die?",
+    "options": [
+     "Deep drawing",
+     "Blanking",
+     "Coining",
+     "Shearing"
+    ],
+    "correct": 0,
+    "explain": "The punch forces the blank into the die cavity, as in making utensils or can bodies."
+   },
+   {
+    "q": "The main purpose of flux in arc welding is to:",
+    "options": [
+     "Increase welding current",
+     "Shield the molten pool from oxidation and form a protective slag",
+     "Cool the electrode",
+     "Harden the base metal"
+    ],
+    "correct": 1,
+    "explain": "Flux cleans the joint and its slag covers the weld while it solidifies."
    }
   ]
  },
@@ -466,6 +554,28 @@
     ],
     "correct": 1,
     "explain": "Self-locking occurs when the friction angle is greater than or equal to the helix angle, so friction alone prevents the thread from unwinding under axial load."
+   },
+   {
+    "q": "The Goodman line on a fatigue diagram relates:",
+    "options": [
+     "Mean stress and alternating stress",
+     "Speed and torque",
+     "Load and deflection",
+     "Pitch and lead"
+    ],
+    "correct": 0,
+    "explain": "It gives safe combinations of mean and alternating stress for infinite life."
+   },
+   {
+    "q": "The module of a gear is defined as:",
+    "options": [
+     "Pitch circle diameter ÷ number of teeth",
+     "Number of teeth ÷ pitch circle diameter",
+     "Addendum ÷ dedendum",
+     "Face width ÷ diameter"
+    ],
+    "correct": 0,
+    "explain": "Module m = d/z, in mm. Meshing gears must have the same module."
    }
   ]
  },
@@ -560,6 +670,28 @@
     ],
     "correct": 2,
     "explain": "Because of the connecting rod's obliquity, maximum slider velocity occurs slightly before the crank reaches 90°, except in the limiting case of an infinitely long rod."
+   },
+   {
+    "q": "The Grashof condition for a four-bar chain is satisfied when:",
+    "options": [
+     "Shortest + longest ≤ sum of the other two links",
+     "Shortest + longest > sum of the other two links",
+     "All links are equal",
+     "The two shortest links are equal"
+    ],
+    "correct": 0,
+    "explain": "If s + l ≤ p + q, at least one link can make a full rotation."
+   },
+   {
+    "q": "Which mechanism gives a slow cutting stroke and a quick return in a shaper?",
+    "options": [
+     "Whitworth quick-return mechanism",
+     "Scotch yoke",
+     "Geneva mechanism",
+     "Ackermann mechanism"
+    ],
+    "correct": 0,
+    "explain": "The Whitworth mechanism makes the forward stroke take longer than the return stroke."
    }
   ]
  },
@@ -643,6 +775,28 @@
     ],
     "correct": 1,
     "explain": "Clearance means the shaft is smaller than the hole, so assembly is free."
+   },
+   {
+    "q": "A micrometer has a screw pitch of 0.5 mm and 50 thimble divisions. Its least count is:",
+    "options": [
+     "0.1 mm",
+     "0.01 mm",
+     "0.05 mm",
+     "0.001 mm"
+    ],
+    "correct": 1,
+    "explain": "Least count = pitch ÷ divisions = 0.5/50 = 0.01 mm."
+   },
+   {
+    "q": "Flatness of a lapped surface is checked using light interference with an:",
+    "options": [
+     "Optical flat",
+     "Vernier caliper",
+     "Dial gauge",
+     "Go/No-Go gauge"
+    ],
+    "correct": 0,
+    "explain": "The fringe pattern shows deviations from flatness in fractions of a light wavelength."
    }
   ]
  },
@@ -726,6 +880,28 @@
     ],
     "correct": 1,
     "explain": "It atomises fuel into the intake air. Modern engines use fuel injection instead."
+   },
+   {
+    "q": "Supercharging an engine is done mainly to:",
+    "options": [
+     "Increase the air density entering the cylinder for more power",
+     "Reduce fuel consumption to zero",
+     "Cool the lubricating oil",
+     "Lower the compression ratio"
+    ],
+    "correct": 0,
+    "explain": "More air per cycle lets more fuel burn, so power output rises."
+   },
+   {
+    "q": "Volumetric efficiency of an engine is the ratio of:",
+    "options": [
+     "Actual air volume inducted to the swept volume (at intake conditions)",
+     "Brake power to indicated power",
+     "Work output to heat input",
+     "Fuel mass to air mass"
+    ],
+    "correct": 0,
+    "explain": "It measures how well the cylinder fills with fresh charge."
    }
   ]
  },
@@ -809,6 +985,28 @@
     ],
     "correct": 0,
     "explain": "CAM turns the CAD model into machine instructions."
+   },
+   {
+    "q": "In CNC part programming, G02 produces:",
+    "options": [
+     "Clockwise circular interpolation",
+     "Counter-clockwise circular interpolation",
+     "Rapid positioning",
+     "A dwell"
+    ],
+    "correct": 0,
+    "explain": "G02 is a clockwise arc and G03 is counter-clockwise."
+   },
+   {
+    "q": "Which solid-model representation stores faces, edges and vertices?",
+    "options": [
+     "Boundary representation (B-rep)",
+     "Wireframe only",
+     "Point cloud",
+     "Spreadsheet table"
+    ],
+    "correct": 0,
+    "explain": "B-rep describes a solid by its bounding surfaces and their connectivity."
    }
   ]
  },
@@ -892,6 +1090,28 @@
     ],
     "correct": 0,
     "explain": "Fixing the vital few causes removes most of the problem."
+   },
+   {
+    "q": "Assembly line balancing aims to:",
+    "options": [
+     "Equalise workload across workstations to minimise idle time",
+     "Increase work-in-process inventory",
+     "Maximise setup time",
+     "Reduce product variety"
+    ],
+    "correct": 0,
+    "explain": "A balanced line runs at the pace of the slowest station with minimum waiting."
+   },
+   {
+    "q": "ABC analysis classifies inventory by:",
+    "options": [
+     "Annual consumption value",
+     "Colour of items",
+     "Supplier name",
+     "Storage location"
+    ],
+    "correct": 0,
+    "explain": "A items are few but high-value and need tight control. C items are many and low-value."
    }
   ]
  },
@@ -975,6 +1195,28 @@
     ],
     "correct": 0,
     "explain": "It stores energy and absorbs pressure shocks."
+   },
+   {
+    "q": "Cavitation in a hydraulic pump is usually caused by:",
+    "options": [
+     "Insufficient inlet pressure (restricted suction)",
+     "Excess outlet pressure",
+     "Over-filtering",
+     "Cold weather only"
+    ],
+    "correct": 0,
+    "explain": "Low suction pressure lets vapour or air bubbles form and collapse inside the pump."
+   },
+   {
+    "q": "Pneumatic systems are preferred where:",
+    "options": [
+     "Clean, fast, light-duty motion is needed",
+     "Very high forces are needed",
+     "Precise positioning under heavy load is needed",
+     "An incompressible fluid is essential"
+    ],
+    "correct": 0,
+    "explain": "Air is clean, cheap and fast, but compressible, so it suits lighter duties."
    }
   ]
  },
@@ -1058,6 +1300,28 @@
     ],
     "correct": 1,
     "explain": "Liquid refrigerant boils in the evaporator, absorbing latent heat."
+   },
+   {
+    "q": "Removing moisture from air by cooling it below its dew point is called:",
+    "options": [
+     "Cooling and dehumidification",
+     "Sensible heating",
+     "Humidification",
+     "Adiabatic saturation"
+    ],
+    "correct": 0,
+    "explain": "Water condenses on the cold coil, lowering the humidity ratio."
+   },
+   {
+    "q": "For the same cycle, the COP of a heat pump compared with a refrigerator is:",
+    "options": [
+     "Greater by exactly 1",
+     "Smaller by exactly 1",
+     "Equal",
+     "Double"
+    ],
+    "correct": 0,
+    "explain": "COP(heat pump) = COP(refrigerator) + 1."
    }
   ]
  },
@@ -1141,6 +1405,28 @@
     ],
     "correct": 0,
     "explain": "It lets a microcontroller read analogue sensors."
+   },
+   {
+    "q": "A thermocouple works on the principle of:",
+    "options": [
+     "The Seebeck effect",
+     "The Hall effect",
+     "The piezoelectric effect",
+     "The Doppler effect"
+    ],
+    "correct": 0,
+    "explain": "Two dissimilar metals joined at two points produce a voltage proportional to the temperature difference."
+   },
+   {
+    "q": "A SCARA robot is best suited to:",
+    "options": [
+     "High-speed planar assembly and pick-and-place",
+     "Heavy spot welding in all orientations",
+     "Underwater inspection",
+     "Surgery"
+    ],
+    "correct": 0,
+    "explain": "SCARA arms are rigid vertically and compliant in the horizontal plane."
    }
   ]
  },
@@ -1224,6 +1510,172 @@
     ],
     "correct": 0,
     "explain": "It is always below 100% for real machines because of losses."
+   },
+   {
+    "q": "A force of 50 N moves a body 4 m in its own direction. The work done is:",
+    "options": [
+     "12.5 J",
+     "54 J",
+     "200 J",
+     "46 J"
+    ],
+    "correct": 2,
+    "explain": "Work = force × distance = 50 × 4 = 200 J."
+   },
+   {
+    "q": "The SI unit of pressure is:",
+    "options": [
+     "N",
+     "Pa",
+     "J",
+     "W"
+    ],
+    "correct": 1,
+    "explain": "1 pascal = 1 N/m²."
+   }
+  ]
+ },
+ {
+  "id": "ht",
+  "name": "Heat Transfer",
+  "questions": [
+   {
+    "q": "Heat transfer by direct molecular contact within a solid is called:",
+    "options": [
+     "Conduction",
+     "Convection",
+     "Radiation",
+     "Advection"
+    ],
+    "correct": 0,
+    "explain": "Conduction passes energy between neighbouring molecules without bulk motion."
+   },
+   {
+    "q": "Fourier's law says the heat flux is proportional to:",
+    "options": [
+     "The temperature gradient",
+     "The square of temperature",
+     "Pressure",
+     "Fluid velocity"
+    ],
+    "correct": 0,
+    "explain": "q = −k dT/dx. Heat flows down the temperature gradient."
+   },
+   {
+    "q": "The Biot number compares:",
+    "options": [
+     "Internal conduction resistance to surface convection resistance",
+     "Inertia to viscous forces",
+     "Radiation to conduction",
+     "Momentum to thermal diffusivity"
+    ],
+    "correct": 0,
+    "explain": "Bi = hL/k. A small Bi (below about 0.1) means a lumped-capacitance analysis is valid."
+   },
+   {
+    "q": "The Stefan–Boltzmann law states that a black body's emissive power is proportional to:",
+    "options": [
+     "T⁴ (absolute temperature)",
+     "T",
+     "T²",
+     "T³"
+    ],
+    "correct": 0,
+    "explain": "E = σT⁴, with T in kelvin."
+   },
+   {
+    "q": "For the same terminal temperatures and area, a counter-flow heat exchanger compared with parallel flow generally has:",
+    "options": [
+     "Higher effectiveness",
+     "Lower effectiveness",
+     "Identical performance",
+     "Zero heat transfer"
+    ],
+    "correct": 0,
+    "explain": "Counter-flow gives a larger mean temperature difference (LMTD), so it transfers more heat."
+   },
+   {
+    "q": "The Nusselt number represents:",
+    "options": [
+     "Convective to conductive heat transfer at a surface",
+     "Momentum to thermal diffusivity",
+     "Inertia to viscous forces",
+     "Buoyancy to viscous forces"
+    ],
+    "correct": 0,
+    "explain": "Nu = hL/k. The Prandtl number is the momentum-to-thermal diffusivity ratio."
+   }
+  ]
+ },
+ {
+  "id": "mat",
+  "name": "Engineering Materials",
+  "questions": [
+   {
+    "q": "Which crystal structure is typical of aluminium and copper?",
+    "options": [
+     "Face-centred cubic (FCC)",
+     "Body-centred cubic (BCC)",
+     "Hexagonal close-packed (HCP)",
+     "Simple cubic"
+    ],
+    "correct": 0,
+    "explain": "FCC metals have many slip systems, which makes them ductile."
+   },
+   {
+    "q": "Slow cooling of 0.8% carbon (eutectoid) steel gives a structure called:",
+    "options": [
+     "Pearlite",
+     "Martensite",
+     "Bainite only",
+     "Pure ferrite"
+    ],
+    "correct": 0,
+    "explain": "Pearlite is a lamellar mix of ferrite and cementite."
+   },
+   {
+    "q": "The main purpose of annealing is to:",
+    "options": [
+     "Soften the metal, relieve stress and refine grain",
+     "Increase hardness sharply",
+     "Case-harden the surface",
+     "Magnetise the part"
+    ],
+    "correct": 0,
+    "explain": "Heating and slow furnace cooling makes the metal softer and easier to machine."
+   },
+   {
+    "q": "Which heat treatment can produce a hard, brittle martensitic structure in steel?",
+    "options": [
+     "Quenching",
+     "Annealing",
+     "Normalising",
+     "Tempering"
+    ],
+    "correct": 0,
+    "explain": "Rapid cooling traps carbon and forms martensite, which is tempered afterwards to regain toughness."
+   },
+   {
+    "q": "The Jominy end-quench test measures:",
+    "options": [
+     "Hardenability",
+     "Impact toughness",
+     "Creep life",
+     "Fatigue strength"
+    ],
+    "correct": 0,
+    "explain": "It shows how deep hardness penetrates from a quenched end."
+   },
+   {
+    "q": "Grey cast iron is weak in tension mainly because of:",
+    "options": [
+     "Graphite flakes acting as internal notches",
+     "Too much silicon alone",
+     "Its dark colour",
+     "Low density"
+    ],
+    "correct": 0,
+    "explain": "The flakes concentrate stress, but they also give good damping and compressive strength."
    }
   ]
  }
